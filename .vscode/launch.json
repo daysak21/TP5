@@ -1,0 +1,23 @@
+
+
+
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Déboguer main.js",
+            "skipFiles": ["<node_internals>/**"],
+            "program": "${workspaceFolder}/main.js"
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Déboguer serveur",
+            "skipFiles": ["<node_internals>/**"],
+            "program": "${workspaceFolder}/serveur1.js",
+            "args": ["4000"]
+        }
+    ]
+}

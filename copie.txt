@@ -1,0 +1,4 @@
+Contenu copié :
+Ceci est un fichier de données pour l'exercice Node.js.
+Apprentissage des modules fs et http.
+Date : 01/12/2025 15:24:54

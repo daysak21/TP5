@@ -1,0 +1,26 @@
+{
+  "name": "tp-nodejs",
+  "version": "1.0.0",
+  "description": "TP Node.js - Apprentissage des bases",
+  "main": "serveur1.js",
+  "scripts": {
+    "start": "node serveur1.js 3000",
+    "dev": "nodemon serveur1.js 3000",
+    "dev-5000": "nodemon serveur1.js 5000",
+    "test": "node main.js",
+    "html-server": "node serveur-html.js",
+    "lecture": "node lectureFichier.js"
+  },
+  "keywords": [
+    "nodejs",
+    "tp",
+    "server",
+    "http",
+    "fs"
+  ],
+  "author": "Votre Nom",
+  "license": "MIT",
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}

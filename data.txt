@@ -1,0 +1,2 @@
+Ceci est un fichier de données pour l'exercice Node.js.
+Apprentissage des modules fs et http.

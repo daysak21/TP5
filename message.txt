@@ -1,0 +1,4 @@
+
+
+Bienvenue sur mon serveur Node.js !
+Ceci est un message dynamique chargé depuis un fichier.
